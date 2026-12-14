@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/gabriel-santos-de-sandes-476129299/"><img src="https://img.shields.io/badge/LinkedIn-2F5BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:gabrielsandes1903@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://SEU-LINK-DO-PORTFOLIO-AQUI"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=101828" alt="Portfólio" /></a>
+<a href="https://gabrielsande.github.io/PortifolioDevSandes/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=101828" alt="Portfólio" /></a>
 
 </div>
 
